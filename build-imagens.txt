@@ -1,0 +1,7 @@
+$ podman build -t imagem-sistema .
+
+$ podman run -d \
+  --name sistema-maquinas \
+  -v /home/user/Local/Templates/Volume:/app/dados:Z \
+  -p 8000:8000 \
+  imagem-sistema
